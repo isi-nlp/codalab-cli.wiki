@@ -55,5 +55,11 @@ The mappings' names should be consistant with the names in your script, i.e., th
 ### 5. Simple management
 Remove a bundle
 ```
-cl rm bundle_id
+cl rm bundle_id or bundle_name
+```
+If there are multiple bundles have the same name, the command will delete the latest one.  
+
+Remove an empty worksheet
+```
+cl wrm worksheet_id or worksheet_name
 ```
