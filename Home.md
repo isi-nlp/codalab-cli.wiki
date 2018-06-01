@@ -16,3 +16,6 @@ ExecStart=path-to-codalab-cli/worker/codalabworker/worker.sh --server http://bun
 ```
 Then make a symbolic link to /lib/systemd/system/ in /etc/systemd/system/network-online.target.wants/
 You may have to create the network-online.target.wants folder in /etc/systemd/system/
+```
+sudo ln -s /lib/systemd/system/codalab.service /etc/systemd/system/network-online.target.wants/
+```
