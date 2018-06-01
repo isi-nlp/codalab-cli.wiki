@@ -42,4 +42,5 @@ cl upload data.tar.gz -w opennmt
 ```
 You will get a uuid of the bundle. Please remember the bundle id you often use for convenience.
 ### 3. Create your bash script
+You have to put the args for qsub in the bash script.
 [Sample bash script](https://drive.google.com/open?id=1YKXlE0zAXK3kBPSF3yYxAj_4Bajz1JSH)
