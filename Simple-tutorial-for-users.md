@@ -71,3 +71,7 @@ For example
 ```
 cl kill run-qsub(or bundle id) -w opennmt
 ```
+You can refer to cl help for the usage of cl.
+```
+cl help
+```
