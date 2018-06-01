@@ -1,3 +1,3 @@
 Welcome to the codalab-cli wiki!
 
-## Worker daemon deployment
+## 1. Worker daemon deployment
