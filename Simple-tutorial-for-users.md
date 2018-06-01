@@ -50,3 +50,4 @@ cl run OpenNMT:0xa86b55 wmt:0x5f2524 'opennmt.sh:0x0a387c' 'qsub opennmt.sh'
 ```
 cl run is followed by bundle name and id mappings. If the bundle is a single file, it should be put inside ''.
 You only need to use first 6 digits of the uuid.
+Mappings are followed by your command. The command should be 'qsub your script'
