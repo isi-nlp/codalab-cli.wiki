@@ -33,3 +33,10 @@ Then you should be able to use cl in your terminal.
 ```
 cl new opennmt
 ```
+### 2. Upload OpenNMT scripts and data to worksheet opennmt:
+```
+cl upload OpenNMT.tar.gz -w opennmt
+```
+```
+cl upload data.tar.gz -w opennmt
+```
