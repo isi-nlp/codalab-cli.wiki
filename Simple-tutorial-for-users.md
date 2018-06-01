@@ -29,3 +29,7 @@ export MAIN_BUNDLE_SERVICE=http://bundle_service_host
 Then you should be able to use cl in your terminal.
 
 ## A simple example of running opennmt:
+### 1.Create a new worksheet called opennmt:
+```
+cl new opennmt
+```
