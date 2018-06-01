@@ -3,7 +3,7 @@ Welcome to the codalab-cli wiki!
 ## 1. Worker daemon deployment
 
 ```
-sudo cp path-to-codalab-cli/codalab.service /lib/systemd/system/network-online.target.wants/
+sudo cp path-to-codalab-cli/codalab.service /lib/systemd/system/
 ```
 For example,
 ```
@@ -14,3 +14,5 @@ If you want to change the path, you have to make the paths in codalab.service co
 [Service]
 ExecStart=path-to-codalab-cli/worker/codalabworker/worker.sh --server http://bundlehost:2900 --password path-to-root.password
 ```
+Then make a symbolic link to /lib/systemd/system/ in /etc/systemd/system/network-online.target.wants/
+You may have to create the network-online.target.wants folder in /etc/systemd/system/
