@@ -19,3 +19,7 @@ You may have to create the network-online.target.wants folder in /etc/systemd/sy
 ```
 sudo ln -s /lib/systemd/system/codalab.service /etc/systemd/system/network-online.target.wants/
 ```
+Then start the service.
+```
+sudo systemctl start codalab
+```
