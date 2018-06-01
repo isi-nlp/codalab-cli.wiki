@@ -45,3 +45,6 @@ You will get a uuid of the bundle. Please remember the bundle id you often use f
 You have to put the args for qsub in the bash script.
 [A sample bash script](https://drive.google.com/open?id=1YKXlE0zAXK3kBPSF3yYxAj_4Bajz1JSH)
 ### 4. Run your job
+```
+cl run OpenNMT:0xa86b55 wmt:0x5f2524 'opennmt.sh:0x0a387c' 'qsub opennmt.sh'
+```
