@@ -1,10 +1,22 @@
 ## For using CodaLab in your own terminal
-### Get the source code
+### 1. Get the source code
 ```
 git clone https://github.com/isi-nlp/codalab-cli.git
 ```
-### Switch to isi_cluster branch
+### 2. Switch to isi_cluster branch
 ```
 git checkout isi_cluster
 ```
-If you have root permission, you can 
+In the following, $HOME will refer to the directory where codalab-cli reside.
+
+If you have root permission, you can simply setup.
+```
+cd $HOME/codalab-cli && ./setup.sh server
+```
+If you don't, install Anaconda2 first. 
+Then, install these three packages:
+```
+conda install -c conda-forge watchdog
+conda install -c conda-forge argcomplete
+conda install -c bioconda fusepy
+```
