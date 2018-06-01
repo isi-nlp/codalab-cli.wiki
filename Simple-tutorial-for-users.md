@@ -29,7 +29,7 @@ export MAIN_BUNDLE_SERVICE=http://bundle_service_host
 Then you should be able to use cl in your terminal.
 
 ## A simple example of running opennmt:
-### 1.Create a new worksheet called opennmt:
+### 1. Create a new worksheet called opennmt:
 ```
 cl new opennmt
 ```
@@ -40,3 +40,6 @@ cl upload OpenNMT.tar.gz -w opennmt
 ```
 cl upload data.tar.gz -w opennmt
 ```
+You will get a uuid of the bundle. Please remember the bundle id you often use for convenience.
+### 3. Create your bash script
+[Sample bash script](https://drive.google.com/open?id=1YKXlE0zAXK3kBPSF3yYxAj_4Bajz1JSH)
