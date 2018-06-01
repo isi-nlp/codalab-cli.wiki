@@ -1,6 +1,6 @@
 Welcome to the codalab-cli wiki!
 
-## 1. Worker daemon deployment
+## Worker daemon deployment
 
 ```
 sudo cp path-to-codalab-cli/codalab.service /lib/systemd/system/
