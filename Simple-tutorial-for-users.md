@@ -8,7 +8,7 @@ git clone https://github.com/isi-nlp/codalab-cli.git
 git checkout isi_cluster
 ```
 ### 3. Setup
-In the following, $HOME will refer to the directory where codalab-cli reside.
+In the following, $HOME will refer to the directory where codalab-cli resides.
 
 If you have root permission, you can simply setup.
 ```
