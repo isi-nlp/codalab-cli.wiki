@@ -20,3 +20,7 @@ conda install -c conda-forge watchdog
 conda install -c conda-forge argcomplete
 conda install -c bioconda fusepy
 ```
+Export the bundle service's address:
+```
+export MAIN_BUNDLE_SERVICE=http://bundle_service_host
+```
