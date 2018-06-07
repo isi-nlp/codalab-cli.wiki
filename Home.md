@@ -2,6 +2,15 @@ Welcome to the codalab-cli wiki!
 
 ## Worker daemon deployment
 
+### 1. Get the source code
+```
+git clone https://github.com/isi-nlp/codalab-cli.git
+```
+### 2. Switch to isi_cluster branch
+```
+git checkout isi_cluster
+```
+
 ```
 sudo cp path-to-codalab-cli/codalab.service /lib/systemd/system/
 ```
