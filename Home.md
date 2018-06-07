@@ -10,9 +10,9 @@ Switch to isi_cluster branch
 ```
 git checkout isi_cluster
 ```
-Then you need to copy codalab.service to /lib/systemd/system/
+Then you need to copy codalab.service to /lib/systemd/system/network-online.target.wants/
 ```
-sudo cp path-to-codalab-cli/codalab.service /lib/systemd/system/
+sudo cp path-to-codalab-cli/codalab.service /lib/systemd/system/network-online.target.wants/
 ```
 For example,
 ```
