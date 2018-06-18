@@ -46,7 +46,7 @@ You have to put the args for qsub in the bash script.
 [A sample bash script](https://drive.google.com/open?id=1YKXlE0zAXK3kBPSF3yYxAj_4Bajz1JSH)
 ### 4. Run your job
 ```
-cl run OpenNMT:0xa86b55 wmt:0x5f2524 'opennmt.sh:0x0a387c' 'qsub opennmt.sh'
+cl run OpenNMT:0xa86b55 wmt:0x5f2524 'opennmt.sh:0x0a387c' 'opennmt.sh'
 ```
 cl run is followed by bundle name and id mappings. If the bundle is a single file, it should be put inside ''.
 You only need to use first 6 digits of the uuid.  
