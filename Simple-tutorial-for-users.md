@@ -54,8 +54,8 @@ You have to put the args for qsub in the bash script.
 
 source /nas/home/tianxie/anaconda2/bin/activate torch
 
-export onmt={{OpenNMT-py}}
-export data={{swa}}
+export onmt={{OpenNMT}}
+export data={{data}}
 
 perl $onmt/tools/tokenizer.perl -l swa < $data/swa.train.src > train.tok.src
 perl $onmt/tools/tokenizer.perl -l en < $data/swa.train.tgt > train.tok.tgt
