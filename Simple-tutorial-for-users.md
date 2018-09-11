@@ -43,7 +43,36 @@ cl upload data.tar.gz -w opennmt
 You will get a uuid of the bundle. Please remember the bundle id you often use for convenience.
 ### 3. Create your bash script
 You have to put the args for qsub in the bash script.
-[A sample bash script](https://drive.google.com/open?id=1YKXlE0zAXK3kBPSF3yYxAj_4Bajz1JSH)
+[A sample bash script]
+```
+#!/usr/bin/env bash
+
+#$ -P other -cwd -pe mt 4 -l h_vmem=6G,gpu=1,h_rt=24:00:00
+
+source /nas/home/tianxie/anaconda2/bin/activate torch
+
+export onmt={{OpenNMT-py}}
+export data={{swa}}
+
+perl $onmt/tools/tokenizer.perl -l swa < $data/swa.train.src > train.tok.src
+perl $onmt/tools/tokenizer.perl -l en < $data/swa.train.tgt > train.tok.tgt
+
+perl $onmt/tools/tokenizer.perl -l swa < $data/swa.dev.src > val.tok.src
+perl $onmt/tools/tokenizer.perl -l en < $data/swa.dev.tgt > val.tok.tgt
+
+perl $onmt/tools/tokenizer.perl -l swa < $data/swa.test.src > test.tok.src
+perl $onmt/tools/tokenizer.perl -l en < $data/swa.test.tgt > test.tok.tgt
+
+python $onmt/preprocess.py -train_src train.tok.src -train_tgt train.tok.tgt -valid_src val.tok.src -valid_tgt val.tok.tgt -save_data demo
+
+python $onmt/train.py -data demo -save_model demo-model -train_steps 5000 -gpuid 0 -optim adam -learning_rate 0.001
+
+python $onmt/translate.py -model demo-model_step_5000.pt -src test.tok.src -output pred.tok -replace_unk -verbose -gpu 0
+
+perl $onmt/tools/detokenize.perl -l en < pred.tok > pred.txt
+
+perl $onmt/tools/multi-bleu-detok.perl $data/swa.test.tgt < pred.txt > result.txt 
+```
 ### 4. Run your job
 ```
 cl run OpenNMT:0xa86b55 wmt:0x5f2524 'opennmt.sh:0x0a387c' 'opennmt.sh'
