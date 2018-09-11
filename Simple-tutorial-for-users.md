@@ -40,10 +40,13 @@ cl upload OpenNMT.tar.gz -w opennmt
 ```
 cl upload data.tar.gz -w opennmt
 ```
+```
+cl upload opennmt.sh -w opennmt
+```
 You will get a uuid of the bundle. Please remember the bundle id you often use for convenience.
 ### 3. Create your bash script
 You have to put the args for qsub in the bash script.
-[A sample bash script]
+[opennmt.sh]
 ```
 #!/usr/bin/env bash
 
